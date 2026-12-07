@@ -16,6 +16,10 @@ The project combines feature engineering, machine learning, model evaluation, au
 - Shows estimated class probabilities
 - Includes automated feature extraction and model inference tests
 
+## Dashboard Preview
+
+![WaferVision AI Dashboard](docs/wafervision-dashboard.png)
+
 ## Model Performance
 
 | Metric | Result |
