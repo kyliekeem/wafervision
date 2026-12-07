@@ -1,0 +1,14 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Large datasets
+data/
+
+# Generated files
+sample_wafer_map.png
+
+# macOS
+.DS_Store
